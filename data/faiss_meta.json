@@ -1,0 +1,63 @@
+[
+  {
+    "time": "seed",
+    "question": "பைதகோரஸ் தொடர் என்ன?",
+    "answer": "பைதகோரஸ் திருஜாதி (Pythagoras) கூறியது: ஒரு நேர்கோட்டில் உள்ள உருண்ட மூன்று பக்கங்களுக்கு இருக்கும் செம்மிப்பினை காண்பிக்கிறது: c² = a² + b². இது ஒருங்கணிதத்தில் நேர்கோட்டு மூன்றாம் பக்கத்தின் நீளத்தை இதுவே கணக்கிட உதவும்.",
+    "lang": "ta"
+  },
+  {
+    "time": "seed",
+    "question": "பூமிக்கு சுற்றுலாத் தூரம் என்ன?",
+    "answer": "பூமியின் சுற்றளவு சுமார் 40,075 கிமீ (வட்டாரமாக).",
+    "lang": "ta"
+  },
+  {
+    "time": "seed",
+    "question": "நன்மை மற்றும் தீமை என்றாலே என்ன?",
+    "answer": "நன்மை என்பது நல்ல செயல்கள்; தீமை என்பது மோசமான செயல்கள். பள்ளி வாழ்க்கையில் நல்ல பழக்கங்கள் வளர்க்கும் வகையில் செயல் செய்ய வேண்டும்.",
+    "lang": "ta"
+  },
+  {
+    "time": "seed",
+    "question": "தண்ணீரின் மூலக்கூறுகள் என்ன?",
+    "answer": "தண்ணீரின் மூலக்கூறு H2O — ஒரு ஆக்ஸிஜன் அணுவும் இரண்டு ஹைட்ரஜன் அணுக்களும்.",
+    "lang": "ta"
+  },
+  {
+    "time": "seed",
+    "question": "மலை மற்றும் கடல் எப்படி உருவாகின?",
+    "answer": "புவியியல் நடவடிக்கைகள் (கட்டமைப்பு, வளிமண்டலங்கள்) மற்றும் நீர்ப்பாய்ச்சல்கள் ஆகியவை மலைகளை உருவாக்கின. கடல் நிலம் வெவ்வேறு காலத்தில் ஆழமானதாக மாறியது.",
+    "lang": "ta"
+  },
+  {
+    "time": "2025-09-15T13:05:10.381241",
+    "question": "தமிழ்நாட்டின் தலைநகரம் எது",
+    "answer": "மன்னிக்கவும் — இணையச் சேவையில் சிலப் பிரச்சினை ஏற்பட்டது: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+    "lang": "ta"
+  },
+  {
+    "time": "2025-09-15T13:06:58.905927",
+    "question": "பூமிக்கு சுற்றுலாத் தூரம் என்ன?",
+    "answer": "மன்னிக்கவும் — இணையச் சேவையில் சிலப் பிரச்சினை ஏற்பட்டது: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+    "lang": "ta"
+  },
+  {
+    "time": "2025-09-15T13:11:44.035757",
+    "question": "பூமிக்கு சுற்றுலாத் தூரம் என்ன?",
+    "answer": "மன்னிக்கவும் — இணையச் சேவையில் சிலப் பிரச்சினை ஏற்பட்டது: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+    "lang": "ta"
+  },
+  {
+    "time": "2025-09-15T13:19:34.843092",
+    "question": "பூமிக்கு சுற்றுலாத் தூரம் என்ன?",
+    "answer": "மன்னிக்கவும் — இணையச் சேவையில் சிலப் பிரச்சினை ஏற்பட்டது: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+    "lang": "ta"
+  },
+  {
+    "time": "2025-09-15T13:34:50.932028",
+    "question": "பூமிக்கு சுற்றுலாத் தூரம் என்ன?",
+    "answer": "⚠️ Online error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+    "lang": "ta",
+    "tag": null
+  }
+]
